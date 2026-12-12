@@ -1,0 +1,218 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Varshitha's Kitchen</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fff8f0;
+        }
+
+        header {
+            background-color: #8b2500;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        header h1 {
+            font-size: 35px;
+        }
+
+        nav {
+            background-color: #333;
+            text-align: center;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-size: 17px;
+        }
+
+        nav a:hover {
+            color: orange;
+        }
+
+        .hero {
+            background-color: #ffdfb5;
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        .hero h2 {
+            color: #8b2500;
+            font-size: 32px;
+        }
+
+        .hero p {
+            margin: 15px;
+            font-size: 18px;
+        }
+
+        .menu {
+            padding: 35px;
+            text-align: center;
+        }
+
+        .menu h2 {
+            color: #8b2500;
+            margin-bottom: 25px;
+        }
+
+        .food-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .food {
+            background: white;
+            width: 220px;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 3px 10px #ccc;
+        }
+
+        .food img {
+            width: 100%;
+            height: 140px;
+            border-radius: 10px;
+            object-fit: cover;
+        }
+
+        .food h3 {
+            margin: 12px;
+            color: #8b2500;
+        }
+
+        .food p {
+            margin: 8px;
+        }
+
+        .price {
+            color: green;
+            font-weight: bold;
+        }
+
+        .about {
+            background-color: #ffe4c4;
+            text-align: center;
+            padding: 35px;
+        }
+
+        .contact {
+            text-align: center;
+            padding: 30px;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 18px;
+        }
+
+        @media(max-width: 600px) {
+            nav a {
+                display: inline-block;
+                margin: 8px;
+            }
+
+            .food-container {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>🍴 Varshitha's Kitchen</h1>
+        <p>Delicious Food, Happy Moments!</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#about">About Us</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section class="hero" id="home">
+        <h2>Welcome to Varshitha's Kitchen</h2>
+        <p>Enjoy delicious and fresh food with your family and friends.</p>
+        <h3>Fresh Food | Best Taste | Best Service</h3>
+    </section>
+
+    <section class="menu" id="menu">
+        <h2>Our Special Menu</h2>
+
+        <div class="food-container">
+
+            <div class="food">
+                <img src="https://images.unsplash.com/photo-1563379091339-03246963d51a?w=400" alt="Biryani">
+                <h3>Chicken Biryani</h3>
+                <p>Delicious spicy biryani.</p>
+                <p class="price">₹220</p>
+            </div>
+
+            <div class="food">
+                <img src="https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?w=400" alt="Paneer">
+                <h3>Paneer Curry</h3>
+                <p>Fresh and tasty paneer curry.</p>
+                <p class="price">₹180</p>
+            </div>
+
+            <div class="food">
+                <img src="https://images.unsplash.com/photo-1556761223-4c4282c73f77?w=400" alt="Pizza">
+                <h3>Veg Pizza</h3>
+                <p>Cheesy and delicious pizza.</p>
+                <p class="price">₹199</p>
+            </div>
+
+            <div class="food">
+                <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=400" alt="Burger">
+                <h3>Burger</h3>
+                <p>Fresh and crispy burger.</p>
+                <p class="price">₹120</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h2>About Us</h2>
+        <p>
+            Varshitha's Kitchen is a family-friendly restaurant.
+            We serve fresh, delicious and quality food.
+            Our aim is to make every customer happy.
+        </p>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2>Contact Us</h2>
+        <p>📍 Vijayawada, Andhra Pradesh</p>
+        <p>📞 Phone: 9876543210</p>
+        <p>✉️ Email: varshithaskitchen@gmail.com</p>
+    </section>
+
+    <footer>
+        <p>© 2026 Varshitha's Kitchen | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
